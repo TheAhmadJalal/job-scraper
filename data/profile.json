@@ -1,0 +1,109 @@
+{
+  "name": "Ahmad Jalal",
+  "headline": "Frontend Engineer — React.js / Next.js / MERN",
+  "location": {
+    "city": "Lahore",
+    "country": "Pakistan",
+    "preferredLocations": ["Remote", "Lahore, Pakistan", "Pakistan"]
+  },
+  "contact": {
+    "email": "ahmadjalal110101@gmail.com",
+    "phone": "+92 347 7704011",
+    "linkedin": "in/theahmadjalal",
+    "github": "github.com/TheAhmadJalal"
+  },
+  "openToRemote": true,
+  "yearsOfExperience": 2,
+  "seniority": "mid",
+  "currentRole": {
+    "title": "Frontend Engineer",
+    "primaryStack": "React.js",
+    "company": "Drophex",
+    "startedAt": "2025-09",
+    "workMode": "Remote"
+  },
+  "experience": [
+    {
+      "company": "Drophex",
+      "title": "Frontend Engineer - React.js",
+      "period": "September 2025 - Present",
+      "location": "Remote",
+      "highlights": [
+        "IoT-based pixel-perfect frontend",
+        "Google Maps integration",
+        "Internationalization (i18n)",
+        "Dark/Light theme"
+      ]
+    },
+    {
+      "company": "Txend Inc.",
+      "title": "Associate Software Engineer",
+      "period": "June 2024 - August 2025",
+      "location": "Lahore, Pakistan",
+      "highlights": [
+        "Python desktop monitoring service",
+        "Vanilla JS cross-browser extension for LLM data-leak prevention"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "Bachelor in Software Engineering",
+    "school": "National University of Computer & Emerging Sciences",
+    "period": "2020 - 2024",
+    "cgpa": 3.21
+  },
+  "skills": {
+    "languages": ["TypeScript", "JavaScript", "Python", "PHP", "Java", "C++", "SQL"],
+    "frontend": ["React", "React.js", "Next.js", "Vue.js", "Redux", "Tailwind"],
+    "backend": ["Node.js", "Express", "REST API"],
+    "databases": ["MongoDB", "PostgreSQL", "MySQL", "SQL Server"],
+    "tools": ["Git", "GitHub", "Linux", "VS Code", "Android Studio"],
+    "domains": [
+      "MERN Stack",
+      "IoT",
+      "Internationalization",
+      "Google Maps",
+      "Browser Extensions",
+      "Encryption",
+      "E-Commerce",
+      "Learning Management Systems"
+    ]
+  },
+  "targetRoles": [
+    "React.js Developer",
+    "React Developer",
+    "Frontend Engineer",
+    "Frontend Developer",
+    "Next.js Developer",
+    "MERN Stack Developer",
+    "Full Stack Developer",
+    "Node.js Developer",
+    "JavaScript Developer",
+    "TypeScript Developer"
+  ],
+  "excludedRoles": [
+    "Senior Staff",
+    "Staff Engineer",
+    "Principal",
+    "Engineering Manager",
+    "Director",
+    "VP",
+    "Head of",
+    "Android Developer",
+    "iOS Developer",
+    "Data Engineer",
+    "DevOps",
+    "SRE",
+    "QA",
+    "Tester"
+  ],
+  "searchPreferences": {
+    "maxPagesPerQuery": 3,
+    "topNQueries": 6
+  },
+  "locationFilter": {
+    "allowRemote": true,
+    "residentIn": ["Pakistan", "Lahore", "Islamabad", "Karachi", "Rawalpindi", "Faisalabad"],
+    "canRelocateTo": []
+  }
+}

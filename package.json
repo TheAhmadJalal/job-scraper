@@ -1,0 +1,42 @@
+{
+  "name": "linkedin-job-scraper",
+  "version": "1.0.0",
+  "description": "Production-ready LinkedIn job scraper with Puppeteer, MongoDB, and an optional Express API",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "scrape": "node src/cli.js",
+    "scrape:personalized": "node src/cli.js personalized",
+    "plan": "node src/cli.js plan",
+    "prune": "node src/cli.js prune",
+    "lint": "echo \"No linter configured\" && exit 0"
+  },
+  "bin": {
+    "linkedin-scraper": "src/cli.js"
+  },
+  "keywords": [
+    "linkedin",
+    "jobs",
+    "scraper",
+    "puppeteer",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mongoose": "^8.8.0",
+    "pino": "^9.5.0",
+    "pino-pretty": "^11.3.0",
+    "puppeteer": "^23.8.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {}
+}
